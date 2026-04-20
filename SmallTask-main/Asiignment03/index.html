@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment03</title>
+</head>
+
+<style>
+
+  body{
+  overflow-x: hidden;
+  }
+  *{
+    margin: 0;
+    padding: 0;
+  }
+
+  .navbar{
+    display: flex;
+    justify-content:space-between;
+    background-color:rgb(69, 68, 68);
+    padding: 20px;
+    width: auto;
+  }
+  
+ .right a{
+   text-decoration: none;
+   color: antiquewhite;
+   padding: 10px;
+   font-size: 16px;
+ }
+
+.left a{
+  text-decoration: none;
+  color: antiquewhite;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.right{
+  /* margin-top: 10px; */
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.right a:hover{
+  color: orange;
+}
+
+
+@media(max-width:560px){
+  .right {
+    flex-direction: column;
+    align-items: center;
+  }
+ 
+}
+</style>
+<body>
+  <div class="navbar">
+    <div class="left">
+      <a href="">SwapnilKengar</a>
+    </div>
+    <div class="right">
+      
+        <a href="">Home</a><a href="">About</a><a href="">Project</a><a href="">Contact</a>
+      
+    </div>
+  </div>
+</body>
+
+</html>

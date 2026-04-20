@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      display: grid;
+      grid-template-columns: repeat(3,200px);
+      grid-template-rows: repeat(2,200px);
+      gap: 10px;
+       
+      justify-content: center;
+    }
+
+    .image{
+      background-image: url(./swapnilpic.jpg);
+      background-size: cover;
+    }
+    .image:hover{
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+  <center><h1>Image Gallery</h1></center>
+  <hr>
+  <div class="container">
+    <div class="image"></div>
+    <div class="image"></div>
+    <div class="image"></div>
+     <div class="image"></div>
+    <div class="image"></div>
+    <div class="image"></div>
+  </div>
+</body>
+</html>
